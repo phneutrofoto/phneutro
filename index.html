@@ -108,14 +108,14 @@ nav.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .hero .sub{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end;margin-top:24px}
 .hero p{font-size:clamp(18px,2vw,23px);line-height:1.4;margin:0;max-width:30ch}
 .hero .who{display:flex;align-items:center;gap:16px;margin-bottom:18px;font-weight:700}
-.hero .who img{width:84px;height:84px;border-radius:50%;object-fit:cover;background:var(--y);border:2px solid var(--y)}
+.hero .who img{flex:none;width:84px;height:84px;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:center;background:var(--y);border:2px solid var(--y)}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
 [data-enter]>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
 [data-enter]>*:nth-child(2){animation-delay:.15s}[data-enter]>*:nth-child(3){animation-delay:.3s}
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
 .hero .bg img{animation:zoom 1.6s cubic-bezier(.2,.7,.2,1) both}
 @keyframes zoom{from{transform:scale(1.08);opacity:.3}}
-@media(max-width:760px){.hero .bg{grid-template-columns:1fr}.hero .bg img+img{display:none}.hero .sub{grid-template-columns:1fr}.hero .cta{justify-content:flex-start}.hero .cta .btn{flex:1;justify-content:center}}
+@media(max-width:760px){.hero .who img{width:104px;height:104px}.hero .bg{grid-template-columns:1fr}.hero .bg img+img{display:none}.hero .sub{grid-template-columns:1fr}.hero .cta{justify-content:flex-start}.hero .cta .btn{flex:1;justify-content:center}}
 </style>
 <section class="hero" id="top">
   <div class="bg" id="heroBg"></div>
