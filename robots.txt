@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://phneutrofoto.github.io/sitemap.xml
