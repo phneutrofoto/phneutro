@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fotografo e videomaker a Napoli e in Campania | PH Neutro</title>
-<meta name="description" content="Fotografo e videomaker a Napoli, Salerno e in Campania: matrimoni, eventi, concerti e foto per brand. Scrivi su WhatsApp e chiedi un preventivo per la tua data.">
+<title>Fotografo e videomaker a Nocera Inferiore, Napoli e Campania | PH Neutro</title>
+<meta name="description" content="Fotografo e videomaker con base a Nocera Inferiore (SA): matrimoni, eventi, concerti e foto per brand a Napoli, Salerno e in tutta la Campania. Scrivi su WhatsApp per un preventivo.">
 <link rel="canonical" href="https://phneutrofoto.github.io/phneutro/">
+<meta name="application-name" content="PH Neutro">
+<meta name="apple-mobile-web-app-title" content="PH Neutro">
 <meta name="author" content="Giuseppe Ferraioli">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="PH Neutro">
 <meta property="og:url" content="https://phneutrofoto.github.io/phneutro/">
 <meta property="og:title" content="PH Neutro · Fotografo e videomaker in Campania">
-<meta property="og:description" content="Matrimoni, musica, eventi e brand a Napoli e in Campania, raccontati da Giuseppe Ferraioli.">
+<meta property="og:description" content="Matrimoni, musica, eventi e brand a Nocera Inferiore, Napoli e in Campania, raccontati da Giuseppe Ferraioli.">
 <meta property="og:image" content="https://phneutrofoto.github.io/phneutro/img/DSC02882.jpg">
 <meta property="og:image:width" content="2000">
 <meta property="og:image:height" content="1333">
@@ -25,13 +27,21 @@
   "@type": "ProfessionalService",
   "@id": "https://phneutrofoto.github.io/phneutro/#phneutro",
   "name": "PH Neutro",
-  "description": "Fotografo e videomaker in Campania: matrimoni, eventi, concerti e foto per brand.",
+  "description": "Fotografo e videomaker con base a Nocera Inferiore, in Campania: matrimoni, eventi, concerti e foto per brand.",
   "url": "https://phneutrofoto.github.io/phneutro/",
   "image": "https://phneutrofoto.github.io/phneutro/img/DSC02882.jpg",
   "email": "ferraioli.business@gmail.com",
   "telephone": "+39 338 170 9111",
   "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Nocera Inferiore",
+    "postalCode": "84014",
+    "addressRegion": "SA",
+    "addressCountry": "IT"
+  },
   "areaServed": [
+    {"@type": "City", "name": "Nocera Inferiore"},
     {"@type": "City", "name": "Napoli"},
     {"@type": "City", "name": "Salerno"},
     {"@type": "City", "name": "Caserta"},
@@ -47,6 +57,18 @@
     "sameAs": ["https://www.instagram.com/ph_neutro_giuseppe/"]
   },
   "sameAs": ["https://www.instagram.com/ph_neutro_giuseppe/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://phneutrofoto.github.io/phneutro/#website",
+  "name": "PH Neutro",
+  "alternateName": ["PH Neutro Foto", "PH Neutro Fotografo Napoli", "PH Neutro Fotografo Nocera Inferiore", "PHNEUTRO"],
+  "url": "https://phneutrofoto.github.io/phneutro/",
+  "inLanguage": "it-IT",
+  "publisher": {"@id": "https://phneutrofoto.github.io/phneutro/#phneutro"}
 }
 </script>
 <meta name="theme-color" content="#06302a">
@@ -109,9 +131,13 @@ nav.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .hero p{font-size:clamp(18px,2vw,23px);line-height:1.4;margin:0;max-width:30ch}
 .hero .who{display:flex;align-items:center;gap:16px;margin-bottom:18px;font-weight:700}
 .hero .who img{flex:none;width:84px;height:84px;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:center;background:var(--y);border:2px solid var(--y)}
+.loc{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:clamp(15px,1.6vw,18px);letter-spacing:.02em;padding:8px 16px 8px 12px;border:1.5px solid currentColor;border-radius:999px}
+.loc svg{flex:none}
+.hero .loc{color:var(--y);margin-top:14px}
+.contact .loc{margin-top:22px}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
 [data-enter]>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
-[data-enter]>*:nth-child(2){animation-delay:.15s}[data-enter]>*:nth-child(3){animation-delay:.3s}
+[data-enter]>*:nth-child(2){animation-delay:.15s}[data-enter]>*:nth-child(3){animation-delay:.3s}[data-enter]>*:nth-child(4){animation-delay:.45s}
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
 .hero .bg img{animation:zoom 1.6s cubic-bezier(.2,.7,.2,1) both}
 @keyframes zoom{from{transform:scale(1.08);opacity:.3}}
@@ -122,6 +148,7 @@ nav.top .btn{min-height:42px;padding:0 18px;font-size:14px}
   <div class="wrap" data-enter>
     <div class="who"><img id="avatar" alt="Giuseppe Ferraioli, fotografo e videomaker"> Giuseppe Ferraioli · Fotografo e videomaker in Campania</div>
     <h1>PH Neutro</h1>
+    <div class="loc"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Di base a Nocera Inferiore (SA)</div>
     <div class="sub">
       <p>Foto e video per matrimoni, concerti, eventi e brand a Napoli, Salerno, Caserta e in tutta la Campania. Dopo anni a raccontare la vita a bordo delle navi MSC, oggi lavoro a terra.</p>
       <div class="cta"><a class="btn solid" href="#lavori">Guarda i lavori</a><a class="btn ghost" href="#contatti">Chiedi un preventivo</a></div>
@@ -278,7 +305,8 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin
 </style>
 <section class="contact" id="contatti"><div class="wrap">
   <h2>Raccontiamo il tuo prossimo evento</h2>
-  <p style="font-size:19px;max-width:46ch;margin:22px 0 0">Dal primo scatto all'ultimo frame, ti consegno contenuti pronti per essere condivisi. Lavoro a Napoli e provincia, Salerno, Caserta, Avellino, Benevento e in tutta la Campania. Scrivimi con data, luogo e tipo di evento.</p>
+  <p style="font-size:19px;max-width:46ch;margin:22px 0 0">Dal primo scatto all'ultimo frame, ti consegno contenuti pronti per essere condivisi. Sono di base a Nocera Inferiore e lavoro a Napoli e provincia, Salerno, Caserta, Avellino, Benevento e in tutta la Campania. Scrivimi con data, luogo e tipo di evento.</p>
+  <div class="loc"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Nocera Inferiore (SA) · Campania</div><br>
   <a class="mail" href="mailto:ferraioli.business@gmail.com">ferraioli.business@gmail.com</a>
   <div class="row">
     <a class="btn solid" href="https://wa.me/393381709111?text=Ciao%2C%20vorrei%20un%20preventivo" target="_blank" rel="noopener">WhatsApp</a>
@@ -286,7 +314,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin
     <a class="btn ghost" href="mailto:ferraioli.business@gmail.com?subject=Richiesta%20preventivo">Scrivi una mail</a>
     <a class="btn ghost" href="https://www.instagram.com/ph_neutro_giuseppe/" target="_blank" rel="noopener">Instagram @ph_neutro_giuseppe</a>
   </div>
-  <footer><span>PH Neutro · Giuseppe Ferraioli</span><span>Fotografo e videomaker a Napoli e in Campania</span></footer>
+  <footer><span>PH Neutro · Giuseppe Ferraioli</span><span>Fotografo e videomaker a Nocera Inferiore, Napoli e in Campania</span></footer>
 </div></section>
 </main>
 
